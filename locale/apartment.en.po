@@ -1,0 +1,198 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: apartment\n"
+"Language: en\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "@1 in Ap. @2 (@3)"
+msgstr "@1 in Ap. @2 (@3)"
+
+msgid "Apartment @1 (@2)"
+msgstr "Apartment @1 (@2)"
+
+msgid "Rent apartment @1 here by right-clicking this panel!"
+msgstr "Rent apartment @1 here by right-clicking this panel!"
+
+msgid "Apartment rental control panel for apartment @1 (@2)"
+msgstr "Apartment rental control panel for apartment @1 (@2)"
+
+msgid "Apartment Configuration"
+msgstr "Apartment Configuration"
+
+msgid "Category"
+msgstr "Category"
+
+msgid "In one category, every player can only rent one apartment."
+msgstr "In one category, every player can only rent one apartment."
+
+msgid "Name or ID"
+msgstr "Name or ID"
+
+msgid "This is the unique ID of this apartment in this category."
+msgstr "This is the unique ID of this apartment in this category."
+
+msgid "The apartment shall extend this many blocks from this panel:"
+msgstr "The apartment shall extend this many blocks from this panel:"
+
+msgid "Back"
+msgstr "Back"
+
+msgid "Left"
+msgstr "Left"
+
+msgid "Right"
+msgstr "Right"
+
+msgid "Front"
+msgstr "Front"
+
+msgid "Up"
+msgstr "Up"
+
+msgid "Down"
+msgstr "Down"
+
+msgid "Abort"
+msgstr "Abort"
+
+msgid "Store and Offer"
+msgstr "Store and Offer"
+
+msgid "Error: Not all fields have been filled."
+msgstr "Error: Not all fields have been filled."
+
+msgid "Error: The area is too large."
+msgstr "Error: The area is too large."
+
+msgid "Error: The apartment @1@@@2 already exists. Please choose a different name or category."
+msgstr "Error: The apartment @1@@@2 already exists. Please choose a different name or category."
+
+msgid "Apartment @1@@@2 is ready for rental."
+msgstr "Apartment @1@@@2 is ready for rental."
+
+msgid "Failed to create apartment @1@@@2. (@3)"
+msgstr "Failed to create apartment @1@@@2. (@3)"
+
+msgid "This apartment @nhave been rented."
+msgstr "This apartment @nhave been rented."
+
+msgid "This apartment @nwas glitched."
+msgstr "This apartment @nwas glitched."
+
+msgid "Unrent"
+msgstr "Unrent"
+
+msgid "You have ended your rent of apartment @1@@@2. It is free for others to rent again."
+msgstr "You have ended your rent of apartment @1@@@2. It is free for others to rent again."
+
+msgid "Something went wrong when giving back the apartment @1@@@2. (@3)"
+msgstr "Something went wrong when giving back the apartment @1@@@2. (@3)"
+
+msgid "Dig the panel @nto remove this apartment."
+msgstr "Dig the panel @nto remove this apartment."
+
+msgid "Rent"
+msgstr "Rent"
+
+msgid "This apartment (@1@@@2) is not registered. Please unrent it and ask the original builder to re-configure this panel."
+msgstr "This apartment (@1@@@2) is not registered. Please unrent it and ask the original builder to re-configure this panel."
+
+msgid "Sorry, you can only rent one apartment per category at a time. You have already rented apartment @1@@@2."
+msgstr "Sorry, you can only rent one apartment per category at a time. You have already rented apartment @1@@@2."
+
+msgid "You have rented apartment @1@@@2. Enjoy your stay!"
+msgstr "You have rented apartment @1@@@2. Enjoy your stay!"
+
+msgid "Something went wrong when renting the apartment @1@@@2. (@3)"
+msgstr "Something went wrong when renting the apartment @1@@@2. (@3)"
+
+msgid "Force Unrent"
+msgstr "Force Unrent"
+
+msgid "Player @1 has been thrown out of apartment @2@@@3. It can now be rented by another player."
+msgstr "Player @1 has been thrown out of apartment @2@@@3. It can now be rented by another player."
+
+msgid "Something went wrong when throwing @1 out of the apartment @2@@@3. (@4)"
+msgstr "Something went wrong when throwing @1 out of the apartment @2@@@3. (@4)"
+
+msgid "Apartment @1@@@2"
+msgstr "Apartment @1@@@2"
+
+msgid "Owner: @1"
+msgstr "Owner: @1"
+
+msgid "Now rented by: @1"
+msgstr "Now rented by: @1"
+
+msgid "The apartment extends this many blocks from this panel:"
+msgstr "The apartment extends this many blocks from this panel:"
+
+msgid "- vacant -"
+msgstr "- vacant -"
+
+msgid "Never"
+msgstr "Never"
+
+msgid "Unknown"
+msgstr "Unknown"
+
+msgid "Renter Information"
+msgstr "Renter Information"
+
+msgid "Last login: @1"
+msgstr "Last login: @1"
+
+msgid "Items in chests: @1"
+msgstr "Items in chests: @1"
+
+msgid "Items in inventory: @1"
+msgstr "Items in inventory: @1"
+
+msgid "Allows player to throw other players out from apartments not owned by them."
+msgstr "Allows player to throw other players out from apartments not owned by them."
+
+msgid "Apartment Management Panel (unconfigured)"
+msgstr "Apartment Management Panel (unconfigured)"
+
+msgid "Apartment Management Panel (owned by @1)"
+msgstr "Apartment Management Panel (owned by @1)"
+
+msgid "Sorry. Only the original owner of this apartment control panel can dig it."
+msgstr "Sorry. Only the original owner of this apartment control panel can dig it."
+
+msgid "The apartment is currently rented to @1. Please end that first."
+msgstr "The apartment is currently rented to @1. Please end that first."
+
+msgid "Error: Could not find information about the apartment panel that is to be removed."
+msgstr "Error: Could not find information about the apartment panel that is to be removed."
+
+msgid "Removed apartment @1@@@2 successfully."
+msgstr "Removed apartment @1@@@2 successfully."
+
+msgid "Apartment Configuration Copier"
+msgstr "Apartment Configuration Copier"
+
+msgid "Please configure the panel first before copying configurations from it."
+msgstr "Please configure the panel first before copying configurations from it."
+
+msgid "Apartment Configuration Copier@nU:@1 D:@2 L:@3 R:@4 F:@5 B:@6@n@7@@@8@nRightclick on a panel to paste the configurations."
+msgstr "Apartment Configuration Copier@nU:@1 D:@2 L:@3 R:@4 F:@5 B:@6@n@7@@@8@nRightclick on a panel to paste the configurations."
+
+msgid "Configuration copied."
+msgstr "Configuration copied."
+
+msgid "Apartment Management Panel"
+msgstr "Apartment Management Panel"
+
+msgid "[<category>]"
+msgstr "[<category>]"
+
+msgid "Teleports you back to the apartment you rented."
+msgstr "Teleports you back to the apartment you rented."
+
+msgid "You do not have an apartment in category @1."
+msgstr "You do not have an apartment in category @1."
+
+msgid "Welcome back to your apartment @1@@@2."
+msgstr "Welcome back to your apartment @1@@@2."

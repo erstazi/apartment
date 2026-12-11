@@ -1,0 +1,198 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: apartment\n"
+"Language: nl\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "@1 in Ap. @2 (@3)"
+msgstr "@1 in Apt. @2 (@3)"
+
+msgid "Apartment @1 (@2)"
+msgstr "Appartement @1 (@2)"
+
+msgid "Rent apartment @1 here by right-clicking this panel!"
+msgstr "Huur appartement @1 door met de rechtermuisknop op dit paneel te klikken!"
+
+msgid "Apartment rental control panel for apartment @1 (@2)"
+msgstr "Bedieningspaneel voor de verhuur van appartement @1 (@2)"
+
+msgid "Apartment Configuration"
+msgstr "Appartement configureren"
+
+msgid "Category"
+msgstr "Categorie"
+
+msgid "In one category, every player can only rent one apartment."
+msgstr "Elke speler kan per categorie maar één appartement huren."
+
+msgid "Name or ID"
+msgstr "Naam of ID"
+
+msgid "This is the unique ID of this apartment in this category."
+msgstr "Dit is de unieke ID van dit appartement binnen deze categorie."
+
+msgid "The apartment shall extend this many blocks from this panel:"
+msgstr "Het appartement strekt zich vanaf dit paneel zoveel blokken uit:"
+
+msgid "Back"
+msgstr "Achter"
+
+msgid "Left"
+msgstr "Links"
+
+msgid "Right"
+msgstr "Rechts"
+
+msgid "Front"
+msgstr "Voor"
+
+msgid "Up"
+msgstr "Omhoog"
+
+msgid "Down"
+msgstr "Omlaag"
+
+msgid "Abort"
+msgstr "Annuleren"
+
+msgid "Store and Offer"
+msgstr "Opslaan en aanbieden"
+
+msgid "Error: Not all fields have been filled."
+msgstr "Fout: Niet alle velden zijn ingevuld."
+
+msgid "Error: The area is too large."
+msgstr "Fout: Het gebied is te groot."
+
+msgid "Error: The apartment @1@@@2 already exists. Please choose a different name or category."
+msgstr "Fout: Appartement @1@@@2 bestaat al. Kies een andere naam of categorie."
+
+msgid "Apartment @1@@@2 is ready for rental."
+msgstr "Appartement @1@@@2 is klaar voor verhuur."
+
+msgid "Failed to create apartment @1@@@2. (@3)"
+msgstr "Appartement @1@@@2 kon niet worden aangemaakt. (@3)"
+
+msgid "This apartment @nhave been rented."
+msgstr "Dit appartement @nis verhuurd."
+
+msgid "This apartment @nwas glitched."
+msgstr "Bij dit appartement @nis een fout opgetreden."
+
+msgid "Unrent"
+msgstr "Huur beëindigen"
+
+msgid "You have ended your rent of apartment @1@@@2. It is free for others to rent again."
+msgstr "Je hebt de huur van appartement @1@@@2 beëindigd. Het is weer beschikbaar voor anderen."
+
+msgid "Something went wrong when giving back the apartment @1@@@2. (@3)"
+msgstr "Er is iets misgegaan bij het teruggeven van appartement @1@@@2. (@3)"
+
+msgid "Dig the panel @nto remove this apartment."
+msgstr "Breek het paneel af @nom dit appartement te verwijderen."
+
+msgid "Rent"
+msgstr "Huren"
+
+msgid "This apartment (@1@@@2) is not registered. Please unrent it and ask the original builder to re-configure this panel."
+msgstr "Dit appartement (@1@@@2) is niet geregistreerd. Beëindig de huur en vraag de oorspronkelijke bouwer om dit paneel opnieuw in te stellen."
+
+msgid "Sorry, you can only rent one apartment per category at a time. You have already rented apartment @1@@@2."
+msgstr "Je kunt per categorie maar één appartement tegelijk huren. Je hebt appartement @1@@@2 al gehuurd."
+
+msgid "You have rented apartment @1@@@2. Enjoy your stay!"
+msgstr "Je hebt appartement @1@@@2 gehuurd. Veel plezier!"
+
+msgid "Something went wrong when renting the apartment @1@@@2. (@3)"
+msgstr "Er is iets misgegaan bij het huren van appartement @1@@@2. (@3)"
+
+msgid "Force Unrent"
+msgstr "Huur gedwongen beëindigen"
+
+msgid "Player @1 has been thrown out of apartment @2@@@3. It can now be rented by another player."
+msgstr "Speler @1 is uit appartement @2@@@3 gezet. Een andere speler kan het nu huren."
+
+msgid "Something went wrong when throwing @1 out of the apartment @2@@@3. (@4)"
+msgstr "Er is iets misgegaan bij het uitzetten van @1 uit appartement @2@@@3. (@4)"
+
+msgid "Apartment @1@@@2"
+msgstr "Appartement @1@@@2"
+
+msgid "Owner: @1"
+msgstr "Eigenaar: @1"
+
+msgid "Now rented by: @1"
+msgstr "Momenteel gehuurd door: @1"
+
+msgid "The apartment extends this many blocks from this panel:"
+msgstr "Het appartement strekt zich vanaf dit paneel zoveel blokken uit:"
+
+msgid "- vacant -"
+msgstr "- beschikbaar -"
+
+msgid "Never"
+msgstr "Nooit"
+
+msgid "Unknown"
+msgstr "Onbekend"
+
+msgid "Renter Information"
+msgstr "Huurdersinformatie"
+
+msgid "Last login: @1"
+msgstr "Laatst ingelogd: @1"
+
+msgid "Items in chests: @1"
+msgstr "Voorwerpen in kisten: @1"
+
+msgid "Items in inventory: @1"
+msgstr "Items in inventaris: @1"
+
+msgid "Allows player to throw other players out from apartments not owned by them."
+msgstr "Staat spelers toe andere spelers uit appartementen te zetten die niet van hen zijn."
+
+msgid "Apartment Management Panel (unconfigured)"
+msgstr "Appartementbeheerpaneel (niet ingesteld)"
+
+msgid "Apartment Management Panel (owned by @1)"
+msgstr "Appartementbeheerpaneel (eigendom van @1)"
+
+msgid "Sorry. Only the original owner of this apartment control panel can dig it."
+msgstr "Sorry. Alleen de oorspronkelijke eigenaar van dit appartementbedieningspaneel mag het afbreken."
+
+msgid "The apartment is currently rented to @1. Please end that first."
+msgstr "Het appartement is momenteel verhuurd aan @1. Beëindig die huur eerst."
+
+msgid "Error: Could not find information about the apartment panel that is to be removed."
+msgstr "Fout: Er is geen informatie gevonden over het appartementpaneel dat verwijderd moet worden."
+
+msgid "Removed apartment @1@@@2 successfully."
+msgstr "Appartement @1@@@2 is succesvol verwijderd."
+
+msgid "Apartment Configuration Copier"
+msgstr "Appartementconfiguratiekopieerder"
+
+msgid "Please configure the panel first before copying configurations from it."
+msgstr "Stel het paneel eerst in voordat je de configuratie ervan kopieert."
+
+msgid "Apartment Configuration Copier@nU:@1 D:@2 L:@3 R:@4 F:@5 B:@6@n@7@@@8@nRightclick on a panel to paste the configurations."
+msgstr "Appartementconfiguratiekopieerder@nOmhoog:@1 Omlaag:@2 Links:@3 Rechts:@4 Voor:@5 Achter:@6@n@7@@@8@nKlik met de rechtermuisknop op een paneel om de configuratie te plakken."
+
+msgid "Configuration copied."
+msgstr "Configuratie gekopieerd."
+
+msgid "Apartment Management Panel"
+msgstr "Appartementbeheerpaneel"
+
+msgid "[<category>]"
+msgstr "[<categorie>]"
+
+msgid "Teleports you back to the apartment you rented."
+msgstr "Teleporteert je terug naar het appartement dat je hebt gehuurd."
+
+msgid "You do not have an apartment in category @1."
+msgstr "Je hebt geen appartement in categorie @1."
+
+msgid "Welcome back to your apartment @1@@@2."
+msgstr "Welkom terug in je appartement @1@@@2."

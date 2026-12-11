@@ -1,0 +1,198 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: apartment\n"
+"Language: fr\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "@1 in Ap. @2 (@3)"
+msgstr "@1 dans Apt. @2 (@3)"
+
+msgid "Apartment @1 (@2)"
+msgstr "Appartement @1 (@2)"
+
+msgid "Rent apartment @1 here by right-clicking this panel!"
+msgstr "Louez l'appartement @1 en faisant un clic droit sur ce panneau !"
+
+msgid "Apartment rental control panel for apartment @1 (@2)"
+msgstr "Panneau de gestion de la location de l'appartement @1 (@2)"
+
+msgid "Apartment Configuration"
+msgstr "Configuration de l'appartement"
+
+msgid "Category"
+msgstr "Catégorie"
+
+msgid "In one category, every player can only rent one apartment."
+msgstr "Chaque joueur ne peut louer qu'un seul appartement par catégorie."
+
+msgid "Name or ID"
+msgstr "Nom ou identifiant"
+
+msgid "This is the unique ID of this apartment in this category."
+msgstr "Il s'agit de l'identifiant unique de cet appartement dans cette catégorie."
+
+msgid "The apartment shall extend this many blocks from this panel:"
+msgstr "L'appartement s'étendra sur ce nombre de blocs à partir de ce panneau :"
+
+msgid "Back"
+msgstr "Arrière"
+
+msgid "Left"
+msgstr "Gauche"
+
+msgid "Right"
+msgstr "Droite"
+
+msgid "Front"
+msgstr "Avant"
+
+msgid "Up"
+msgstr "Haut"
+
+msgid "Down"
+msgstr "Bas"
+
+msgid "Abort"
+msgstr "Annuler"
+
+msgid "Store and Offer"
+msgstr "Enregistrer et proposer"
+
+msgid "Error: Not all fields have been filled."
+msgstr "Erreur : certains champs ne sont pas remplis."
+
+msgid "Error: The area is too large."
+msgstr "Erreur : la zone est trop grande."
+
+msgid "Error: The apartment @1@@@2 already exists. Please choose a different name or category."
+msgstr "Erreur : l'appartement @1@@@2 existe déjà. Choisissez un autre nom ou une autre catégorie."
+
+msgid "Apartment @1@@@2 is ready for rental."
+msgstr "L'appartement @1@@@2 est prêt à être loué."
+
+msgid "Failed to create apartment @1@@@2. (@3)"
+msgstr "Impossible de créer l'appartement @1@@@2. (@3)"
+
+msgid "This apartment @nhave been rented."
+msgstr "Cet appartement @nest loué."
+
+msgid "This apartment @nwas glitched."
+msgstr "Cet appartement @na subi une erreur."
+
+msgid "Unrent"
+msgstr "Résilier la location"
+
+msgid "You have ended your rent of apartment @1@@@2. It is free for others to rent again."
+msgstr "Vous avez mis fin à la location de l'appartement @1@@@2. Il est de nouveau disponible à la location."
+
+msgid "Something went wrong when giving back the apartment @1@@@2. (@3)"
+msgstr "Une erreur s'est produite lors de la restitution de l'appartement @1@@@2. (@3)"
+
+msgid "Dig the panel @nto remove this apartment."
+msgstr "Détruisez le panneau @npour supprimer cet appartement."
+
+msgid "Rent"
+msgstr "Louer"
+
+msgid "This apartment (@1@@@2) is not registered. Please unrent it and ask the original builder to re-configure this panel."
+msgstr "Cet appartement (@1@@@2) n'est pas enregistré. Résiliez la location et demandez au constructeur d'origine de reconfigurer ce panneau."
+
+msgid "Sorry, you can only rent one apartment per category at a time. You have already rented apartment @1@@@2."
+msgstr "Vous ne pouvez louer qu'un seul appartement par catégorie à la fois. Vous avez déjà loué l'appartement @1@@@2."
+
+msgid "You have rented apartment @1@@@2. Enjoy your stay!"
+msgstr "Vous avez loué l'appartement @1@@@2. Bon séjour !"
+
+msgid "Something went wrong when renting the apartment @1@@@2. (@3)"
+msgstr "Une erreur s'est produite lors de la location de l'appartement @1@@@2. (@3)"
+
+msgid "Force Unrent"
+msgstr "Expulser"
+
+msgid "Player @1 has been thrown out of apartment @2@@@3. It can now be rented by another player."
+msgstr "Le joueur @1 a été expulsé de l'appartement @2@@@3. Un autre joueur peut maintenant le louer."
+
+msgid "Something went wrong when throwing @1 out of the apartment @2@@@3. (@4)"
+msgstr "Une erreur s'est produite lors de l'expulsion de @1 de l'appartement @2@@@3. (@4)"
+
+msgid "Apartment @1@@@2"
+msgstr "Appartement @1@@@2"
+
+msgid "Owner: @1"
+msgstr "Propriétaire : @1"
+
+msgid "Now rented by: @1"
+msgstr "Actuellement loué par : @1"
+
+msgid "The apartment extends this many blocks from this panel:"
+msgstr "L'appartement s'étend sur ce nombre de blocs à partir de ce panneau :"
+
+msgid "- vacant -"
+msgstr "- libre -"
+
+msgid "Never"
+msgstr "Jamais"
+
+msgid "Unknown"
+msgstr "Inconnu"
+
+msgid "Renter Information"
+msgstr "Informations sur le locataire"
+
+msgid "Last login: @1"
+msgstr "Dernière connexion : @1"
+
+msgid "Items in chests: @1"
+msgstr "Objets dans les coffres : @1"
+
+msgid "Items in inventory: @1"
+msgstr "Objets dans l'inventaire : @1"
+
+msgid "Allows player to throw other players out from apartments not owned by them."
+msgstr "Permet à un joueur d'expulser d'autres joueurs d'appartements dont il n'est pas propriétaire."
+
+msgid "Apartment Management Panel (unconfigured)"
+msgstr "Panneau de gestion des appartements (non configuré)"
+
+msgid "Apartment Management Panel (owned by @1)"
+msgstr "Panneau de gestion des appartements (propriété de @1)"
+
+msgid "Sorry. Only the original owner of this apartment control panel can dig it."
+msgstr "Désolé. Seul le propriétaire initial de ce panneau de gestion peut le détruire."
+
+msgid "The apartment is currently rented to @1. Please end that first."
+msgstr "L'appartement est actuellement loué à @1. Veuillez d'abord mettre fin à cette location."
+
+msgid "Error: Could not find information about the apartment panel that is to be removed."
+msgstr "Erreur : impossible de trouver les informations concernant le panneau de l'appartement à supprimer."
+
+msgid "Removed apartment @1@@@2 successfully."
+msgstr "L'appartement @1@@@2 a été supprimé avec succès."
+
+msgid "Apartment Configuration Copier"
+msgstr "Copieur de configuration d'appartement"
+
+msgid "Please configure the panel first before copying configurations from it."
+msgstr "Veuillez d'abord configurer le panneau avant d'en copier la configuration."
+
+msgid "Apartment Configuration Copier@nU:@1 D:@2 L:@3 R:@4 F:@5 B:@6@n@7@@@8@nRightclick on a panel to paste the configurations."
+msgstr "Copieur de configuration d'appartement@nHaut :@1 Bas :@2 Gauche :@3 Droite :@4 Avant :@5 Arrière :@6@n@7@@@8@nFaites un clic droit sur un panneau pour y coller la configuration."
+
+msgid "Configuration copied."
+msgstr "Configuration copiée."
+
+msgid "Apartment Management Panel"
+msgstr "Panneau de gestion des appartements"
+
+msgid "[<category>]"
+msgstr "[<catégorie>]"
+
+msgid "Teleports you back to the apartment you rented."
+msgstr "Vous téléporte dans l'appartement que vous avez loué."
+
+msgid "You do not have an apartment in category @1."
+msgstr "Vous n'avez pas d'appartement dans la catégorie @1."
+
+msgid "Welcome back to your apartment @1@@@2."
+msgstr "Bienvenue à nouveau dans votre appartement @1@@@2."

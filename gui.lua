@@ -1,4 +1,3 @@
-
 local S = minetest.get_translator("apartment")
 local gui = flow.widgets
 local p = {}
@@ -35,7 +34,13 @@ local function is_chest(node_name)
 		or node_name:lower():find("chest", 1, true) ~= nil
 end
 
--- Count individual items in all chests inside an apartment.
+-- Identify smartshop shops and smartshop external storage nodes.
+local function is_smartshop(node_name)
+	return minetest.get_item_group(node_name, "smartshop") > 0
+		or minetest.get_item_group(node_name, "smartshop_storage") > 0
+end
+
+-- Count individual items in all chests and smartshops inside an apartment.
 local function count_apartment_chest_items(pos, meta)
 	local node = minetest.get_node(pos)
 
@@ -99,6 +104,22 @@ local function count_apartment_chest_items(pos, meta)
 					if lists then
 						for _, list in pairs(lists) do
 							for _, stack in ipairs(list) do
+								total_items = total_items + stack:get_count()
+							end
+						end
+					end
+
+				elseif chest_node and is_smartshop(chest_node.name) then
+					local shop_meta = minetest.get_meta(chest_pos)
+
+					-- Admin shops have unlimited stock, so they hold no real items.
+					if shop_meta:get_int("unlimited") ~= 1 then
+						-- Only "main" is real stock. The give/pay lists are
+						-- price templates, not items stored in the shop.
+						local main = shop_meta:get_inventory():get_list("main")
+
+						if main then
+							for _, stack in ipairs(main) do
 								total_items = total_items + stack:get_count()
 							end
 						end
@@ -441,7 +462,7 @@ p.panel_control = flow.make_gui(function(player, ctx)
 				w = 1, expand = true
 			},
 			can_view_chest_items and gui.Label {
-				label = S("Items in chests: @1", chest_items),
+				label = S("Items in inventory: @1", chest_items),
 				w = 1, expand = true
 			} or gui.Label {
 				label = "",
