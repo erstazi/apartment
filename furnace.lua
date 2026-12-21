@@ -4,7 +4,7 @@ local furnace_fire_sounds = {}
 local function can_use(pos, player)
   local name = player and player:get_player_name() or ""
   local owner = minetest.get_meta(pos):get_string("owner")
-  return name ~= "" and (owner == "" or owner == name) and not minetest.is_protected(pos, name)
+  return name ~= "" and (owner == "" or owner == name)
 end
 
 local function can_dig(pos, player)
