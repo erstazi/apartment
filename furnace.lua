@@ -51,6 +51,14 @@ local function stop_sound(pos)
   end
 end
 
+local function get_owner_infotext(meta)
+  local owner = meta:get_string("owner")
+  if owner ~= "" then
+    return "\n"..S("Owner: @1", owner)
+  end
+  return ""
+end
+
 local function swap_node(pos, name)
   local node = minetest.get_node(pos)
   if node.name ~= name then
@@ -226,7 +234,7 @@ local function furnace_timer(pos, elapsed)
   meta:set_float("fuel_time", fuel_time)
   meta:set_float("src_time", src_time)
   meta:set_string("formspec", formspec)
-  meta:set_string("infotext", (active and S("Furnace active") or S("Furnace inactive")).."\n"..S("(Item: @1; Fuel: @2)", item_state, fuel_state))
+  meta:set_string("infotext", (active and S("Furnace active") or S("Furnace inactive")).."\n"..S("(Item: @1; Fuel: @2)", item_state, fuel_state)..get_owner_infotext(meta))
   return active
 end
 
@@ -293,12 +301,14 @@ end
 
 local function after_place_node(pos, placer)
   local owner = get_apartment_owner(pos)
+  local meta = minetest.get_meta(pos)
 
   if owner and owner ~= "" then
-    local meta = minetest.get_meta(pos)
     meta:set_string("owner", owner)
     meta:set_string("doors_owner", owner)
   end
+
+  meta:set_string("infotext", S("Furnace inactive")..get_owner_infotext(meta))
 end
 
 local function on_construct(pos)
@@ -317,17 +327,7 @@ local function on_inventory_change(pos)
 end
 
 local function on_blast(pos)
-  local drops = {}
-  for _, listname in ipairs({"src", "fuel", "dst"}) do
-    local inv = minetest.get_meta(pos):get_inventory()
-    for _, stack in ipairs(inv:get_list(listname) or {}) do
-      if not stack:is_empty() then drops[#drops + 1] = stack end
-    end
-  end
-  drops[#drops + 1] = "apartment:furnace"
-  stop_sound(pos)
-  minetest.remove_node(pos)
-  return drops
+  return {}
 end
 
 local common = {
