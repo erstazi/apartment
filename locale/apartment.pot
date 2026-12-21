@@ -199,3 +199,39 @@ msgstr ""
 
 msgid "Welcome back to your apartment @1@@@2."
 msgstr ""
+
+#: furnace.lua
+msgid "Apartment Furnace"
+msgstr ""
+
+#: furnace.lua
+msgid "Furnace is empty"
+msgstr ""
+
+#: furnace.lua
+msgid "100% (output full)"
+msgstr ""
+
+#: furnace.lua
+msgid "@1%"
+msgstr ""
+
+#: furnace.lua
+msgid "Not cookable"
+msgstr ""
+
+#: furnace.lua
+msgid "Empty"
+msgstr ""
+
+#: furnace.lua
+msgid "Furnace active"
+msgstr ""
+
+#: furnace.lua
+msgid "(Item: @1; Fuel: @2)"
+msgstr ""
+
+#: furnace.lua
+msgid "Furnace inactive"
+msgstr ""

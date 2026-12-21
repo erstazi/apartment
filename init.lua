@@ -102,6 +102,7 @@ apartment.restore_data = function()
 end
 
 dofile(MP .. "/chg_owner.lua")
+dofile(MP .. "/furnace.lua")
 
 apartment.rent = function(pos, owner, oldmetadata, actor)
 	local node = minetest.get_node(pos)

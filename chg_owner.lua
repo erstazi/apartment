@@ -176,6 +176,12 @@ apartment.chg_owner = function(panel_pos, pos, category, descr, original_owner, 
 				else
 					infotext = "Locked sign in Ap. " .. descr .. " (" .. disp_pname .. ")"
 				end
+			elseif n.name == "apartment:furnace" or n.name == "apartment:furnace_active" then
+				if original_owner == owner then
+					infotext = S_default("Furnace") .. " (owned by " .. owner_or_orig .. ")"
+				else
+					infotext = S("Furnace in Ap. @1 (@2)", disp_descr, disp_pname)
+				end
 			end
 			if infotext ~= "" then
 				meta:set_string("infotext", infotext)

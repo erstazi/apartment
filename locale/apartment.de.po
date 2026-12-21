@@ -196,3 +196,39 @@ msgstr "Du hast keine Wohnung in der Kategorie @1."
 
 msgid "Welcome back to your apartment @1@@@2."
 msgstr "Willkommen zurück in deiner Wohnung @1@@@2."
+
+#: furnace.lua
+msgid "Apartment Furnace"
+msgstr "Wohnungsofen"
+
+#: furnace.lua
+msgid "Furnace is empty"
+msgstr "Der Ofen ist leer"
+
+#: furnace.lua
+msgid "100% (output full)"
+msgstr "100% (Ausgabe voll)"
+
+#: furnace.lua
+msgid "@1%"
+msgstr "@1%"
+
+#: furnace.lua
+msgid "Not cookable"
+msgstr "Nicht schmelzbar"
+
+#: furnace.lua
+msgid "Empty"
+msgstr "Leer"
+
+#: furnace.lua
+msgid "Furnace active"
+msgstr "Ofen aktiv"
+
+#: furnace.lua
+msgid "(Item: @1; Fuel: @2)"
+msgstr "(Gegenstand: @1; Brennstoff: @2)"
+
+#: furnace.lua
+msgid "Furnace inactive"
+msgstr "Ofen inaktiv"

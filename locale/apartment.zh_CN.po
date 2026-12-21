@@ -196,3 +196,39 @@ msgstr "你在类别 @1 中没有公寓。"
 
 msgid "Welcome back to your apartment @1@@@2."
 msgstr "欢迎回到你的公寓 @1@@@2。"
+
+#: furnace.lua
+msgid "Apartment Furnace"
+msgstr "公寓熔炉"
+
+#: furnace.lua
+msgid "Furnace is empty"
+msgstr "熔炉为空"
+
+#: furnace.lua
+msgid "100% (output full)"
+msgstr "100%（输出已满）"
+
+#: furnace.lua
+msgid "@1%"
+msgstr "@1%"
+
+#: furnace.lua
+msgid "Not cookable"
+msgstr "无法烹饪"
+
+#: furnace.lua
+msgid "Empty"
+msgstr "空"
+
+#: furnace.lua
+msgid "Furnace active"
+msgstr "熔炉正在运行"
+
+#: furnace.lua
+msgid "(Item: @1; Fuel: @2)"
+msgstr "（物品：@1；燃料：@2）"
+
+#: furnace.lua
+msgid "Furnace inactive"
+msgstr "熔炉已关闭"

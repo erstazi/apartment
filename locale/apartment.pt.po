@@ -196,3 +196,39 @@ msgstr "Não tem um apartamento na categoria @1."
 
 msgid "Welcome back to your apartment @1@@@2."
 msgstr "Bem-vindo de volta ao seu apartamento @1@@@2."
+
+#: furnace.lua
+msgid "Apartment Furnace"
+msgstr "Forno de apartamento"
+
+#: furnace.lua
+msgid "Furnace is empty"
+msgstr "O forno está vazio"
+
+#: furnace.lua
+msgid "100% (output full)"
+msgstr "100% (saída cheia)"
+
+#: furnace.lua
+msgid "@1%"
+msgstr "@1%"
+
+#: furnace.lua
+msgid "Not cookable"
+msgstr "Não pode ser cozinhado"
+
+#: furnace.lua
+msgid "Empty"
+msgstr "Vazio"
+
+#: furnace.lua
+msgid "Furnace active"
+msgstr "Forno ligado"
+
+#: furnace.lua
+msgid "(Item: @1; Fuel: @2)"
+msgstr "(Item: @1; Combustível: @2)"
+
+#: furnace.lua
+msgid "Furnace inactive"
+msgstr "Forno desligado"
