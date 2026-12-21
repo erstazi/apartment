@@ -362,6 +362,7 @@ active.on_timer = furnace_timer
 active.on_destruct = stop_sound
 minetest.register_node("apartment:furnace_active", active)
 
+--[[
 minetest.register_craft({
   type = "shapeless",
   output = "apartment:furnace",
@@ -370,3 +371,4 @@ minetest.register_craft({
     "default:mese_crystal",
   },
 })
+]]
