@@ -8,7 +8,12 @@ local function can_use(pos, player)
 end
 
 local function can_dig(pos, player)
-  if not can_use(pos, player) then return false end
+  if not player then return false end
+  local name = player:get_player_name()
+  if not minetest.check_player_privs(name, {apartment_unrent = true})
+      and not minetest.check_player_privs(name, {server = true}) then
+    return false
+  end
   local inv = minetest.get_meta(pos):get_inventory()
   return inv:is_empty("fuel") and inv:is_empty("dst") and inv:is_empty("src")
 end
@@ -225,6 +230,77 @@ local function furnace_timer(pos, elapsed)
   return active
 end
 
+local function get_apartment_owner(pos)
+  for category, apartments in pairs(apartment.apartments or {}) do
+    for descr, record in pairs(apartments) do
+      if record and record.pos then
+        local panel_pos = record.pos
+        local panel_node = minetest.get_node(panel_pos)
+        local meta = minetest.get_meta(panel_pos)
+
+        local size_up = meta:get_int("size_up")
+        local size_down = meta:get_int("size_down")
+        local size_right = meta:get_int("size_right")
+        local size_left = meta:get_int("size_left")
+        local size_front = meta:get_int("size_front")
+        local size_back = meta:get_int("size_back")
+
+        local x1, x2 = panel_pos.x, panel_pos.x
+        local y1, y2 = panel_pos.y, panel_pos.y
+        local z1, z2 = panel_pos.z, panel_pos.z
+
+        if panel_node.param2 == 0 then
+          x1 = x1 - size_left
+          x2 = x2 + size_right
+          z1 = z1 - size_front
+          z2 = z2 + size_back
+        elseif panel_node.param2 == 1 then
+          z1 = z1 - size_right
+          z2 = z2 + size_left
+          x1 = x1 - size_front
+          x2 = x2 + size_back
+        elseif panel_node.param2 == 2 then
+          x1 = x1 - size_right
+          x2 = x2 + size_left
+          z1 = z1 - size_back
+          z2 = z2 + size_front
+        elseif panel_node.param2 == 3 then
+          z1 = z1 - size_left
+          z2 = z2 + size_right
+          x1 = x1 - size_back
+          x2 = x2 + size_front
+        end
+
+        y1 = y1 - size_down
+        y2 = y2 + size_up
+
+        if pos.x >= x1 and pos.x <= x2
+            and pos.y >= y1 and pos.y <= y2
+            and pos.z >= z1 and pos.z <= z2 then
+          local original_owner = record.original_owner or meta:get_string("original_owner")
+          local owner = record.owner or meta:get_string("owner")
+
+          if owner == "" or owner == original_owner then
+            owner = original_owner
+          end
+
+          return owner
+        end
+      end
+    end
+  end
+end
+
+local function after_place_node(pos, placer)
+  local owner = get_apartment_owner(pos)
+
+  if owner and owner ~= "" then
+    local meta = minetest.get_meta(pos)
+    meta:set_string("owner", owner)
+    meta:set_string("doors_owner", owner)
+  end
+end
+
 local function on_construct(pos)
   local meta = minetest.get_meta(pos)
   local inv = meta:get_inventory()
@@ -256,6 +332,7 @@ end
 
 local common = {
   description = S("Apartment Furnace"),
+  after_place_node = after_place_node,
   tiles = {"default_furnace_top.png", "default_furnace_bottom.png", "default_furnace_side.png", "default_furnace_side.png", "default_furnace_side.png", "default_furnace_front.png"},
   paramtype2 = "facedir",
   groups = {cracky = 2},
