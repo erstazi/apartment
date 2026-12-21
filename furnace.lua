@@ -362,6 +362,62 @@ active.on_timer = furnace_timer
 active.on_destruct = stop_sound
 minetest.register_node("apartment:furnace_active", active)
 
+
+local function convert_locked_furnace(pos, node, clicker, itemstack)
+  if not clicker or not clicker:is_player() then return end
+
+  local name = clicker:get_player_name()
+  local meta = minetest.get_meta(pos)
+
+  if minetest.check_player_privs(name, {server = true})
+      and itemstack:get_name() == "apartment:furnace" then
+
+    local old_meta = meta:to_table()
+    local owner = get_apartment_owner(pos)
+
+    if not owner or owner == "" then
+      owner = old_meta.fields and old_meta.fields.owner or ""
+    end
+
+    local new_node = {
+      name = "apartment:furnace",
+      param1 = node.param1,
+      param2 = node.param2,
+    }
+
+    minetest.set_node(pos, new_node)
+    meta = minetest.get_meta(pos)
+    meta:from_table(old_meta)
+
+    meta:set_string("owner", owner)
+    meta:set_string("doors_owner", owner)
+    meta:set_string("formspec", inactive_formspec())
+    meta:set_string("infotext", S("Furnace inactive")..get_owner_infotext(meta))
+    minetest.get_node_timer(pos):start(1)
+
+    itemstack:take_item()
+    clicker:set_wielded_item(itemstack)
+    return
+  end
+
+  minetest.show_formspec(name,
+    "nodemeta:"..pos.x..","..pos.y..","..pos.z,
+    meta:get_string("formspec"))
+end
+
+minetest.register_on_mods_loaded(function()
+  for _, name in ipairs({
+    "locks:shared_locked_furnace",
+    "locks:shared_locked_furnace_active",
+  }) do
+    if minetest.registered_nodes[name] then
+      minetest.override_item(name, {
+        on_rightclick = convert_locked_furnace,
+      })
+    end
+  end
+end)
+
 --[[
 minetest.register_craft({
   type = "shapeless",
