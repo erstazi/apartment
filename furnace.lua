@@ -354,7 +354,7 @@ inactive.on_timer = furnace_timer
 minetest.register_node("apartment:furnace", inactive)
 
 local active = table.copy(common)
-active.tiles = {"default_furnace_top.png^[colorize:#000000:45", "default_furnace_bottom.png^[colorize:#000000:45", "default_furnace_side.png^[colorize:#000000:45", "default_furnace_side.png^[colorize:#000000:45", "default_furnace_side.png^[colorize:#000000:45", {name = "default_furnace_front_active.png^[colorize:#000000:45", backface_culling = false, animation = {type = "vertical_frames", aspect_w = 16, aspect_h = 16, length = 1.5}}
+active.tiles = {"default_furnace_top.png^[colorize:#000000:45", "default_furnace_bottom.png^[colorize:#000000:45", "default_furnace_side.png^[colorize:#000000:45", "default_furnace_side.png^[colorize:#000000:45", "default_furnace_side.png^[colorize:#000000:45", {name = "default_furnace_front_active.png^[colorize:#000000:45", backface_culling = false, animation = {type = "vertical_frames", aspect_w = 16, aspect_h = 16, length = 1.5}}}
 active.light_source = 8
 active.drop = "apartment:furnace"
 active.groups = {cracky = 2, not_in_creative_inventory = 1}
