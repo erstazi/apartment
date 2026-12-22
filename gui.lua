@@ -40,7 +40,7 @@ local function is_smartshop(node_name)
 		or minetest.get_item_group(node_name, "smartshop_storage") > 0
 end
 
--- Count individual items in all chests and smartshops inside an apartment.
+-- Count individual items in all chests, furnaces, and smartshops inside an apartment.
 local function count_apartment_chest_items(pos, meta)
 	local node = minetest.get_node(pos)
 
@@ -122,6 +122,13 @@ local function count_apartment_chest_items(pos, meta)
 							for _, stack in ipairs(main) do
 								total_items = total_items + stack:get_count()
 							end
+						end
+					end
+				elseif chest_node and (chest_node.name == "apartment:furnace" or chest_node.name == "apartment:furnace_active") then
+					local inv = minetest.get_meta(chest_pos):get_inventory()
+					for _, list_name in ipairs({"fuel", "src", "dst"}) do
+						for _, stack in ipairs(inv:get_list(list_name) or {}) do
+							total_items = total_items + stack:get_count()
 						end
 					end
 				end
